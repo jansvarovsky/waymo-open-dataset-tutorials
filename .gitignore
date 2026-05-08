@@ -1,0 +1,6 @@
+waymo-venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+adc.json
+application_default_credentials.json
